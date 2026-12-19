@@ -4,11 +4,12 @@
 
 # NEKKETSU KOUKOU DODGEBALL-BU — SOCCER HEN MD
 
-### Traducción al castellano · v2.8
+### Traducción al castellano · v2.20
 
 **Mega Drive / Genesis · Technos Japan, 1992 · Japón (exclusivo)**
 
 **Traductor:** Psicopompo
+**Descarga:** [itch.io](https://psicopompo.itch.io/nekketsu-koukou-dodgeball-bu-soccer-hen-md-en-castellano) · [Romhacking.net](https://www.romhacking.net/translations/7659/)
 
 ---
 
@@ -56,9 +57,9 @@ Si tu ROM no coincide con estas sumas, el parche no funcionará.
 | | |
 |---|---|
 | Tamaño | 1.048.576 bytes (1 MB) |
-| CRC32 | `8BA4F074` |
-| MD5 | `30C69454512344419B622DB67D51E65B` |
-| SHA-1 | `608739BF89A75915A5D90719D9E0BAC3D8AAA3F2` |
+| CRC32 | `3A042C44` |
+| MD5 | `30A21598693D170D9C1B6EC2037D6B15` |
+| SHA-1 | `62692060103BF42660515DBA8E9037A30CEDD8FE` |
 
 La ROM crece de 512 KB a 1 MB. Es normal: la traducción necesita espacio
 para las fuentes nuevas, los gráficos redibujados y el código añadido.
@@ -71,8 +72,8 @@ Se incluyen dos formatos:
 
 | Archivo | Notas |
 |---|---|
-| `Nekketsu_Soccer_MD_ES_v2_8.bps` | **Recomendado.** Verifica la ROM base |
-| `Nekketsu_Soccer_MD_ES_v2_8.ips` | Alternativa |
+| `Nekketsu Soccer MD (ES) v2.20 (por Psicopompo).bps` | **Recomendado.** Verifica la ROM base |
+| `Nekketsu Soccer MD (ES) v2.20 (por Psicopompo).ips` | Alternativa |
 
 - **BPS** → Flips (Floating IPS), beat o cualquier parcheador compatible
 - **IPS** → Lunar IPS, Flips, ips.js y similares
@@ -119,6 +120,7 @@ informe.
 
 - Rótulo del título redibujado (`SOCCER MD EDICIÓN`)
 - Placa `ELIGE ESCUELA` de la pantalla de selección
+- Placa `ELIGE CAMPO` de la pantalla de selección de campo en Duelo 2J
 - Cinta verde del rótulo de la sala del club, reconstruida
 - Fuente gruesa nueva de 20 letras para los nombres de equipo
 - Corazones (♥) en los diálogos de Misako, como en el original
@@ -179,6 +181,8 @@ Algunas capturas de la traducción.
 
 | Versión | Cambios |
 |---|---|
+| **v2.20** | Traducido el rótulo de elegir campo en el modo Duelo 2J, que seguía en japonés. Corregido el texto «¿CAMBIAR POSICIÓN? SÍ / NO», que no se veía en la alineación del jugador 2, y la posición de su puntero. |
+| **v2.19** | Correcciones menores (minor fixes). |
 | **v2.8** | Restaurada la presentación de partido en castellano a partir del segundo encuentro: una versión anterior había desactivado la llamada a la rutina que la dibuja y salía íntegra en japonés. |
 | v2.7 | Corregido el destello de caracteres japoneses en la pantalla de resultados. Anulado el pintado original que reutilizaba la tabla de la pantalla de selección. |
 | v2.6 | Corregido el volcado de fuente que escribía sobre el *nametable*. Eliminado el `NO` residual de la pantalla de alineación. |
